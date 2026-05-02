@@ -1,6 +1,6 @@
-# Note-taking App
+# 📝 Note Taking App
 
-*An app to take notes and later edit it.*
+An interactive web app that lets users edit, and manage notes in real time. Notes are displayed as cards, and you can click or tap on a card to edit instantly. This project demonstrates JavaScript event handling, DOM manipulation, and responsive UI design, making it a strong showcase of front‑end usability.
 
 ---
 
@@ -20,15 +20,16 @@
 
 ## 📸 Screenshots
 
-![Screenshot](./assets/images/screenshot.jpeg)
+![Screenshot](./assets/images/screenshot.gif)
 
 ---
 
 ## 📚 Features
 
-- Feature 1: Brief description
-- Feature 2: Brief description
-- Feature 3: Brief description
+- **Card‑Based Notes**: Each note is displayed as a card for easy readability.
+- **Inline Editing**: Click or tap on a card to edit the note directly.
+- **Real‑Time Updates**: Changes are reflected instantly without page reload.
+- **Responsive Layout**: Works seamlessly across desktop and mobile devices.
 
 ---
 
@@ -63,8 +64,11 @@ root/
 
 ## 📌 Future Improvements
 
-- Add accessibility enhancements
-- Improve mobile responsiveness
-- Add more interactive features
+- Add local storage support to persist notes between sessions.
+- Implement search/filter functionality for notes.
+- Add categories or tags for better organization.
+- Include animations for editing transitions.
 
-## About
+## ℹ️ About
+
+This project is part of the **FreeCodeCamp JavaScript curriculum** and highlights **DOM manipulation, inline editing, and recruiter‑ready presentation**.
